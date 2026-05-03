@@ -1,0 +1,20 @@
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# Build folders
+/bin/
+/target/
+
+# Test output
+/test-output/
+/reports/
+/screenshots/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
